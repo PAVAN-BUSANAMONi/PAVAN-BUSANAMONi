@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="100%" role="img" aria-label="Instagram Style Story Highlights">
+  <title>Focus &amp; Skill Story Highlights</title>
+  <defs>
+    <linearGradient id="ig-ring" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f09433"/>
+      <stop offset="25%" stop-color="#e6683c"/>
+      <stop offset="50%" stop-color="#dc2743"/>
+      <stop offset="75%" stop-color="#cc2366"/>
+      <stop offset="100%" stop-color="#bc1888"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Container Background -->
+  <rect x="1" y="1" width="1198" height="188" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="1.2"/>
+  <rect x="10" y="10" width="1180" height="168" rx="14" fill="#161b22" fill-opacity="0.72" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Section Tag -->
+  <text x="30" y="33" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">STORY HIGHLIGHTS · FOCUS TRACKS</text>
+
+  <!-- Highlight 1: Cloud (OCI) -->
+  <g transform="translate(135, 86)">
+    <circle cx="0" cy="0" r="44" fill="#0d1117" stroke="url(#ig-ring)" stroke-width="3.4"/>
+    <circle cx="0" cy="0" r="38" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <!-- Cloud icon -->
+    <g transform="scale(1.12)">
+      <path d="M-15 10 H14 A8 8 0 0 0 16 -6 A12 12 0 0 0 -7 -9 A9 9 0 0 0 -15 10 Z" fill="none" stroke="#f09433" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="-6" cy="2" r="2" fill="#f0f6fc"/>
+      <circle cx="4" cy="2" r="2" fill="#f0f6fc"/>
+      <line x1="-6" y1="2" x2="4" y2="2" stroke="#f0f6fc" stroke-width="1.6"/>
+    </g>
+    <text x="0" y="64" text-anchor="middle" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Cloud (OCI)</text>
+    <text x="0" y="81" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Learning &amp; Cloud Track</text>
+  </g>
+
+  <!-- Highlight 2: DevOps -->
+  <g transform="translate(367, 86)">
+    <circle cx="0" cy="0" r="44" fill="#0d1117" stroke="url(#ig-ring)" stroke-width="3.4"/>
+    <circle cx="0" cy="0" r="38" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <!-- Infinity / CI-CD loop icon -->
+    <g transform="scale(1.12)">
+      <path d="M-16 0 C-16 -9 -5 -9 0 0 C5 9 16 9 16 0 C16 -9 5 -9 0 0 C-5 9 -16 9 -16 0 Z" fill="none" stroke="#e6683c" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="-9" cy="0" r="2" fill="#f0f6fc"/>
+      <circle cx="9" cy="0" r="2" fill="#f0f6fc"/>
+    </g>
+    <text x="0" y="64" text-anchor="middle" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">DevOps</text>
+    <text x="0" y="81" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Docker · K8s · Jenkins</text>
+  </g>
+
+  <!-- Highlight 3: Full Stack -->
+  <g transform="translate(600, 86)">
+    <circle cx="0" cy="0" r="44" fill="#0d1117" stroke="url(#ig-ring)" stroke-width="3.4"/>
+    <circle cx="0" cy="0" r="38" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <!-- Code brackets icon -->
+    <g transform="scale(1.12)">
+      <path d="M-9 -7 L-17 0 L-9 7" fill="none" stroke="#dc2743" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M9 -7 L17 0 L9 7" fill="none" stroke="#dc2743" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="3" y1="-10" x2="-3" y2="10" stroke="#f0f6fc" stroke-width="2.3" stroke-linecap="round"/>
+    </g>
+    <text x="0" y="64" text-anchor="middle" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Full Stack</text>
+    <text x="0" y="81" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">React · Node · TypeScript</text>
+  </g>
+
+  <!-- Highlight 4: Java/SQL -->
+  <g transform="translate(833, 86)">
+    <circle cx="0" cy="0" r="44" fill="#0d1117" stroke="url(#ig-ring)" stroke-width="3.4"/>
+    <circle cx="0" cy="0" r="38" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <!-- Database cylinder icon -->
+    <g transform="scale(1.12)">
+      <ellipse cx="0" cy="-9" rx="13" ry="4.5" fill="none" stroke="#cc2366" stroke-width="2.3"/>
+      <path d="M-13 -9 V8 C-13 11 13 11 13 8 V-9" fill="none" stroke="#cc2366" stroke-width="2.3"/>
+      <path d="M-13 -1 C-13 2 13 2 13 -1" fill="none" stroke="#f0f6fc" stroke-width="1.8"/>
+    </g>
+    <text x="0" y="64" text-anchor="middle" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Java / SQL</text>
+    <text x="0" y="81" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Core Java · MySQL · PHP</text>
+  </g>
+
+  <!-- Highlight 5: GATE 2027 -->
+  <g transform="translate(1065, 86)">
+    <circle cx="0" cy="0" r="44" fill="#0d1117" stroke="url(#ig-ring)" stroke-width="3.4"/>
+    <circle cx="0" cy="0" r="38" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <!-- Graduation cap icon -->
+    <g transform="scale(1.12)">
+      <polygon points="0,-12 18,-4 0,4 -18,-4" fill="none" stroke="#bc1888" stroke-width="2.3" stroke-linejoin="round"/>
+      <path d="M-10 0 V9 C-10 12 10 12 10 9 V0" fill="none" stroke="#f0f6fc" stroke-width="2.1"/>
+      <line x1="16" y1="-3" x2="16" y2="9" stroke="#f09433" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <text x="0" y="64" text-anchor="middle" fill="#f0f6fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">GATE 2027</text>
+    <text x="0" y="81" text-anchor="middle" fill="#8b949e" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">CS Core · DSA Prep</text>
+  </g>
+</svg>
